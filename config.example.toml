@@ -1,0 +1,11 @@
+[billing]
+enabled = true
+# 从浏览器 Network 面板复制 authorization 请求头，保持 Bearer 前缀
+authorization = "Bearer YOUR_TOKEN_HERE"
+# 从浏览器请求中复制完整的 cookie 字符串
+cookie = "YOUR_COOKIE_STRING_HERE"
+# 以下字段从浏览器请求头中复制
+device_id = "YOUR_DEVICE_ID"
+session_id = "YOUR_SESSION_ID"
+shield_data = "YOUR_SHIELD_DATA"
+traffic_id = "YOUR_TRAFFIC_ID"
